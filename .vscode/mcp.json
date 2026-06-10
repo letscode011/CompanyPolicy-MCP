@@ -1,0 +1,10 @@
+{
+	"servers": {
+		"DBserver": {
+			"command": "uv",
+			"args": [
+				"run","--with", "fastmcp","python", "company_server.py"
+			]
+		}
+	}
+}
